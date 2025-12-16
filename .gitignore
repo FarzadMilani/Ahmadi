@@ -1,0 +1,12 @@
+wp-config.php
+.htaccess
+wp-content/uploads/
+wp-content/cashe/
+wp-content/upgrade/
+.log
+.sql
+.zip
+.tar
+.DS_Store
+Thumbs.db
+node_modules/

@@ -1,0 +1,30 @@
+
+Started Import Process
+# System Details: 
+Debug Mode 		: غیرفعال
+Operating System 	: WINNT
+Software 		: Apache/2.4.59 (Win64) PHP/8.2.18 mod_fcgid/2.3.10-dev
+MySQL version 		: 8.3.0
+XML Reader 		: بله
+PHP Version 		: 8.2.18
+PHP Max Input Vars 	: 2500
+PHP Max Post Size 	: 8M
+PHP Extension GD 	: بله
+PHP Max Execution Time 	: 120
+Max Upload Size 	: 2 مگابایت
+Memory Limit 		: محدودیت حافظه فعلی 40M می‌باشد. توصیه میکنیم حداقل 64M حافظه را تنظیم کنید.
+Timezone 		: 3.5
+
+-----
+
+Importing Started! - 07:57:00 UTC
+---
+
+WHY IMPORT PROCESS CAN FAIL? READ THIS - 
+https://wpastra.com/docs/?p=1314&utm_source=demo-import-panel&utm_campaign=import-error&utm_medium=wp-dashboard
+
+---
+
+{"post_title":"Response XML","post_mime_type":"application\/xml","post_content":"","post_status":"inherit"}
+"C:\\wamp64\\www\\wordpress-Fa\\wordpress\/wp-content\/uploads\/2025\/12\/wxr.xml"
+13
