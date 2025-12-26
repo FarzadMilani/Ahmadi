@@ -24152,7 +24152,394 @@ Cc:johnDoe@xyz.com Bcc:johnDoe@xyz.com',
 
 		return $context;
 	}
-	
+
+	/**
+	 * Prepare FluentCart Product list.
+	 *
+	 * @param array $data data.
+	 *
+	 * @return array
+	 */
+	public function search_fluentcart_product_list( $data ) {
+		$options = [];
+
+		if ( ! class_exists( '\FluentCart\App\Models\Product' ) ) {
+			return [
+				'options' => $options,
+				'hasMore' => false,
+			];
+		}
+
+		$page   = isset( $data['page'] ) ? max( 1, intval( $data['page'] ) ) : 1;
+		$limit  = Utilities::get_search_page_limit();
+		$offset = $limit * ( $page - 1 );
+		
+		$search_term = isset( $data['search_term'] ) ? $data['search_term'] : '';
+		
+		// Start with a basic query.
+		$query = \FluentCart\App\Models\Product::where( 'post_status', 'publish' );
+
+		if ( ! empty( $search_term ) ) {
+			$query->where( 'post_title', 'LIKE', '%' . $search_term . '%' );
+		}
+
+		$products = $query->select( [ 'ID', 'post_title' ] )
+			->offset( $offset )
+			->limit( $limit )
+			->get();
+
+		if ( ! empty( $products ) ) {
+			foreach ( $products as $product ) {
+				$options[] = [
+					'label' => $product->post_title,
+					'value' => $product->ID,
+				];
+			}
+		}
+
+		// Get total count for pagination.
+		$total_query = \FluentCart\App\Models\Product::where( 'post_status', 'publish' );
+			
+		if ( ! empty( $search_term ) ) {
+			$total_query->where( 'post_title', 'LIKE', '%' . $search_term . '%' );
+		}
+		
+		$posts_count = $total_query->count();
+
+		return [
+			'options' => $options,
+			'hasMore' => $posts_count > ( $offset + $limit ),
+		];
+	}
+
+	/**
+	 * Search SureDash triggers last data.
+	 *
+	 * @param array $data query params.
+	 *
+	 * @return array
+	 * @since 1.0.0
+	 */
+	public function search_suredash_triggers_last_data( $data ) {
+		$context = [];
+		$term    = isset( $data['search_term'] ) ? $data['search_term'] : '';
+		
+		global $wpdb;
+		
+		// Sample user data reused across all cases.
+		$sample_user = [
+			'user_id'       => 789,
+			'user_login'    => 'john_doe',
+			'user_email'    => 'john@example.com',
+			'user_nicename' => 'John Doe',
+			'display_name'  => 'John Doe',
+		];
+		
+		switch ( $term ) {
+			case 'suredash_comments_data':
+				$recent_comments = $wpdb->get_results(
+					$wpdb->prepare(
+						"SELECT c.*, p.post_title, p.post_content, p.post_author, p.post_type, p.post_status 
+					FROM {$wpdb->comments} c 
+					LEFT JOIN {$wpdb->posts} p ON c.comment_post_ID = p.ID 
+					WHERE c.comment_approved = 1 
+					ORDER BY c.comment_date DESC 
+					LIMIT %d",
+						1
+					)
+				);
+
+				if ( ! empty( $recent_comments ) ) {
+					$comment      = $recent_comments[0];
+					$user_context = [];
+					if ( $comment->user_id ) {
+						$user_context = WordPress::get_user_context( $comment->user_id );
+					}
+
+					$context                   = array_merge(
+						[
+							'comment_id'           => $comment->comment_ID,
+							'comment_content'      => $comment->comment_content,
+							'comment_author'       => $comment->comment_author,
+							'comment_author_email' => $comment->comment_author_email,
+							'comment_date'         => $comment->comment_date,
+							'comment_approved'     => $comment->comment_approved,
+							'comment_type'         => $comment->comment_type,
+							'comment_parent'       => $comment->comment_parent,
+							'post_id'              => $comment->comment_post_ID,
+							'post_title'           => $comment->post_title,
+							'post_content'         => $comment->post_content,
+							'post_author'          => $comment->post_author,
+							'post_type'            => $comment->post_type,
+							'post_status'          => $comment->post_status,
+							'post_permalink'       => get_permalink( $comment->comment_post_ID ),
+							'suredash_post'        => $comment->comment_post_ID,
+						],
+						$user_context
+					);
+					$context['pluggable_data'] = $context;
+					$context['response_type']  = 'live';
+				} else {
+					$context = [
+						'comment_id'           => 123,
+						'comment_content'      => 'This is a sample comment submission',
+						'comment_author'       => 'John Doe',
+						'comment_author_email' => 'john@example.com',
+						'comment_date'         => '2024-01-15 10:30:00',
+						'comment_approved'     => 1,
+						'comment_type'         => 'comment',
+						'comment_parent'       => 0,
+						'post_id'              => 456,
+						'post_title'           => 'Sample Course Title',
+						'post_content'         => 'Course content here...',
+						'post_author'          => 1,
+						'post_type'            => 'suredash_course',
+						'post_status'          => 'publish',
+						'post_permalink'       => 'https://example.com/course/sample-course',
+						'suredash_post'        => 456,
+					];
+					$context = array_merge( $context, $sample_user );
+				
+					$context['pluggable_data'] = $context;
+					$context['response_type']  = 'sample';
+				}
+
+				return $context;
+				
+			case 'suredash_comment_deleted_data':
+				$recent_comments = $wpdb->get_results(
+					$wpdb->prepare(
+						"SELECT c.comment_ID, c.user_id 
+					FROM {$wpdb->comments} c 
+					ORDER BY c.comment_date DESC 
+					LIMIT %d",
+						1
+					)
+				);
+
+				if ( ! empty( $recent_comments ) ) {
+					$comment      = $recent_comments[0];
+					$user_context = WordPress::get_user_context( $comment->user_id );
+
+					$context = array_merge(
+						[
+							'comment_id' => $comment->comment_ID,
+						],
+						$user_context
+					);
+				
+					$context['pluggable_data'] = $context;
+					$context['response_type']  = 'live';
+				} else {
+					$context = array_merge( [ 'comment_id' => 123 ], $sample_user );
+				
+					$context['pluggable_data'] = $context;
+					$context['response_type']  = 'sample';
+				}
+
+				return $context;
+			
+			case 'suredash_post_deleted_data':
+				$recent_posts = $wpdb->get_results(
+					$wpdb->prepare(
+						"SELECT ID, post_author 
+					FROM {$wpdb->posts} 
+					ORDER BY post_date DESC 
+					LIMIT %d",
+						1
+					)
+				);
+
+				if ( ! empty( $recent_posts ) ) {
+					$post         = $recent_posts[0];
+					$user_context = WordPress::get_user_context( $post->post_author );
+
+					$context = array_merge(
+						[
+							'post_id'         => $post->ID,
+							'deleter_user_id' => $post->post_author,
+						],
+						$user_context
+					);
+				
+					$context['pluggable_data'] = $context;
+					$context['response_type']  = 'live';
+				} else {
+					$context = array_merge(
+						[
+							'post_id'         => 456,
+							'deleter_user_id' => 789,
+						],
+						$sample_user 
+					);
+				
+					$context['pluggable_data'] = $context;
+					$context['response_type']  = 'sample';
+				}
+
+				return $context;
+			
+			case 'suredash_post_data':
+				$recent_posts = $wpdb->get_results(
+					$wpdb->prepare(
+						"SELECT * FROM {$wpdb->posts} 
+					WHERE post_status = 'publish' 
+					AND post_type NOT IN ('revision', 'nav_menu_item', 'attachment') 
+					ORDER BY post_date DESC 
+					LIMIT %d",
+						1
+					)
+				);
+
+				if ( ! empty( $recent_posts ) ) {
+					$post         = $recent_posts[0];
+					$user_context = WordPress::get_user_context( $post->post_author );
+
+					$context = array_merge(
+						[
+							'post_id'        => $post->ID,
+							'post_title'     => $post->post_title,
+							'post_content'   => $post->post_content,
+							'post_excerpt'   => $post->post_excerpt,
+							'post_status'    => $post->post_status,
+							'post_author'    => $post->post_author,
+							'post_date'      => $post->post_date,
+							'post_modified'  => $post->post_modified,
+							'post_type'      => $post->post_type,
+							'post_name'      => $post->post_name,
+							'post_permalink' => get_permalink( $post->ID ),
+							'suredash_post'  => $post->ID,
+							'form_data'      => [],
+						],
+						$user_context
+					);
+				
+					$context['pluggable_data'] = $context;
+					$context['response_type']  = 'live';
+				} else {
+					$context = [
+						'post_id'        => 456,
+						'post_title'     => 'Sample Post Title',
+						'post_content'   => 'This is sample post content for SureDash...',
+						'post_excerpt'   => 'Sample excerpt',
+						'post_status'    => 'publish',
+						'post_author'    => 1,
+						'post_date'      => '2024-01-15 10:30:00',
+						'post_modified'  => '2024-01-15 10:35:00',
+						'post_type'      => 'post',
+						'post_name'      => 'sample-post-title',
+						'post_permalink' => 'https://example.com/sample-post-title',
+						'suredash_post'  => 456,
+						'form_data'      => [
+							'post_title'   => 'Sample Post Title',
+							'post_content' => 'Sample content',
+						],
+					];
+					$context = array_merge( $context, $sample_user );
+				
+					$context['pluggable_data'] = $context;
+					$context['response_type']  = 'sample';
+				}
+
+				return $context;
+				
+			case 'suredash_item_bookmarked':
+				$recent_posts = $wpdb->get_results(
+					$wpdb->prepare(
+						"SELECT * FROM {$wpdb->posts} 
+					WHERE post_status = 'publish' 
+					AND post_type NOT IN ('revision', 'nav_menu_item', 'attachment') 
+					ORDER BY post_date DESC 
+					LIMIT %d",
+						1
+					)
+				);
+
+				if ( ! empty( $recent_posts ) ) {
+					$post         = $recent_posts[0];
+					$user_context = WordPress::get_user_context( $post->post_author );
+
+					$context = array_merge(
+						[
+							'item_id'         => $post->ID,
+							'item_type'       => $post->post_type,
+							'bookmark_status' => 'bookmarked',
+							'is_bookmarked'   => true,
+							'is_unbookmarked' => false,
+							'item_title'      => $post->post_title,
+							'item_content'    => $post->post_content,
+							'item_excerpt'    => $post->post_excerpt,
+							'item_author'     => $post->post_author,
+							'item_date'       => $post->post_date,
+							'item_status'     => $post->post_status,
+							'item_permalink'  => get_permalink( $post->ID ),
+						],
+						$user_context
+					);
+				
+					$context['pluggable_data'] = $context;
+					$context['response_type']  = 'live';
+				} else {
+					$context = [
+						'item_id'         => 456,
+						'item_type'       => 'post',
+						'bookmark_status' => 'bookmarked',
+						'is_bookmarked'   => true,
+						'is_unbookmarked' => false,
+						'item_title'      => 'Sample Item Title',
+						'item_content'    => 'This is sample item content for bookmarking...',
+						'item_excerpt'    => 'Sample item excerpt',
+						'item_author'     => 1,
+						'item_date'       => '2024-01-15 10:30:00',
+						'item_status'     => 'publish',
+						'item_permalink'  => 'https://example.com/sample-item-title',
+					];
+					$context = array_merge( $context, $sample_user );
+				
+					$context['pluggable_data'] = $context;
+					$context['response_type']  = 'sample';
+				}
+
+				return $context;
+				
+			case 'suredash_space_data':
+				$recent_posts = $wpdb->get_results(
+					$wpdb->prepare(
+						"SELECT * FROM {$wpdb->posts} 
+					WHERE post_status = 'publish' 
+					AND post_type NOT IN ('revision', 'nav_menu_item', 'attachment') 
+					ORDER BY post_date DESC 
+					LIMIT %d",
+						1
+					)
+				);
+
+				if ( ! empty( $recent_posts ) ) {
+					$post = $recent_posts[0];
+
+					$context = [
+						'space_id'     => $post->ID,
+						'space_status' => 'deleted',
+					];
+				
+					$context['pluggable_data'] = $context;
+					$context['response_type']  = 'live';
+				} else {
+					$context = [
+						'space_id'     => 456,
+						'space_status' => 'deleted',
+					];
+				
+					$context['pluggable_data'] = $context;
+					$context['response_type']  = 'sample';
+				}
+
+				return $context;
+				
+			default:
+				return $context;
+		}
+	}
 	/**
 	 * Get MailerPress contact lists
 	 *
@@ -24467,6 +24854,7 @@ Cc:johnDoe@xyz.com Bcc:johnDoe@xyz.com',
 		}
 		return $context;
 	}
+
 
 }
 

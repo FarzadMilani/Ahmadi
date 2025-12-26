@@ -1,18 +1,34 @@
 [
     {
         "link": "http:\/\/localhost\/wordpress-Fa\/wordpress\/post-type-page-sitemap-1.xml",
-        "updated": "2025-12-16T17:52:27+03:30"
+        "updated": "2025-12-26T11:28:13+03:30"
     },
     {
         "link": "http:\/\/localhost\/wordpress-Fa\/wordpress\/post-type-post-sitemap-1.xml",
-        "updated": "2025-12-16T17:52:25+03:30"
+        "updated": "2025-12-26T11:28:07+03:30"
+    },
+    {
+        "link": "http:\/\/localhost\/wordpress-Fa\/wordpress\/post-type-product-sitemap-1.xml",
+        "updated": "2025-12-26T11:28:13+03:30"
     },
     {
         "link": "http:\/\/localhost\/wordpress-Fa\/wordpress\/post-type-sureforms_form-sitemap-1.xml",
-        "updated": "2025-12-16T17:52:28+03:30"
+        "updated": "2025-12-26T11:28:13+03:30"
     },
     {
         "link": "http:\/\/localhost\/wordpress-Fa\/wordpress\/taxonomy-type-category-sitemap-1.xml",
-        "updated": "2025-12-16T17:52:28+03:30"
+        "updated": "2025-12-26T11:28:13+03:30"
+    },
+    {
+        "link": "http:\/\/localhost\/wordpress-Fa\/wordpress\/taxonomy-type-product_brand-sitemap-1.xml",
+        "updated": "2025-12-26T11:28:13+03:30"
+    },
+    {
+        "link": "http:\/\/localhost\/wordpress-Fa\/wordpress\/taxonomy-type-product_cat-sitemap-1.xml",
+        "updated": "2025-12-26T11:28:13+03:30"
+    },
+    {
+        "link": "http:\/\/localhost\/wordpress-Fa\/wordpress\/taxonomy-type-product_tag-sitemap-1.xml",
+        "updated": "2025-12-26T11:28:13+03:30"
     }
 ]

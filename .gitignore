@@ -10,3 +10,4 @@ wp-content/upgrade/
 .DS_Store
 Thumbs.db
 node_modules/
+wp-content/plugins/google-listings-and-ads/vendor/

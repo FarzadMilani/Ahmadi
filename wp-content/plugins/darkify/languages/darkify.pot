@@ -1,0 +1,2028 @@
+# Copyright (C) 2025 Domain For Sale
+# This file is distributed under the same license as the Domain For Sale package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Domain For Sale\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-12-21 04:16+0000\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. translators: 1: start strong tag, 2: close strong tag. 3: start link 4: close link
+#: src/Admin/Admin.php:224
+msgid "<i>Enjoying %1$sDarkify?%2$s Please rate us %3$sWordPress.org%4$s. Your positive feedback will help us grow more. Thank you! 😊</i>"
+msgstr ""
+
+#: src/Admin/Admin.php:239
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/Admin.php:244
+msgid "Holiday & New Year Sale 🎄 Up To 70% Off!"
+msgstr ""
+
+#: src/Admin/Admin.php:262, src/Admin/HelpPage/Help.php:489, src/Admin/Views/AdvancedSettings.php:48, src/Admin/Views/AdvancedSettings.php:69, src/Admin/Views/AdvancedSettings.php:90, src/Admin/Views/AdvancedSettings.php:109, src/Admin/Views/AdvancedSettings.php:140, src/Admin/Views/AdvancedSettings.php:162, src/Admin/Views/AdvancedSettings.php:189, src/Admin/Views/AdvancedSettings.php:210, src/Admin/Views/AdvancedSettings.php:235, src/Admin/Views/AdvancedSettings.php:258, src/Admin/Views/AdvancedSettings.php:278, src/Admin/Views/AdvancedSettings.php:304, src/Admin/Views/AdvancedSettings.php:320, src/Admin/Views/ColorControl.php:51, src/Admin/Views/ColorControl.php:135, src/Admin/Views/ColorControl.php:158, src/Admin/Views/ColorControl.php:184, src/Admin/Views/ColorControl.php:211, src/Admin/Views/ColorControl.php:228, src/Admin/Views/ColorControl.php:258, src/Admin/Views/ColorControl.php:282, src/Admin/Views/ColorControl.php:309, src/Admin/Views/ColorControl.php:336, src/Admin/Views/ColorControl.php:353, src/Admin/Views/ColorControl.php:382, src/Admin/Views/ColorControl.php:405, src/Admin/Views/ColorControl.php:432, src/Admin/Views/ColorControl.php:460, src/Admin/Views/ColorControl.php:477, src/Admin/Views/ColorControl.php:507, src/Admin/Views/ColorControl.php:532, src/Admin/Views/ColorControl.php:559, src/Admin/Views/ColorControl.php:587, src/Admin/Views/ColorControl.php:603, src/Admin/Views/ColorControl.php:631, src/Admin/Views/ColorControl.php:654, src/Admin/Views/ColorControl.php:681, src/Admin/Views/ColorControl.php:710, src/Admin/Views/ColorControl.php:728, src/Admin/Views/ColorControl.php:757, src/Admin/Views/ColorControl.php:781, src/Admin/Views/ColorControl.php:809, src/Admin/Views/ColorControl.php:837, src/Admin/Views/ColorControl.php:854, src/Admin/Views/ColorControl.php:891, src/Admin/Views/ColorControl.php:910, src/Admin/Views/Control.php:57, src/Admin/Views/Control.php:74, src/Admin/Views/Control.php:92, src/Admin/Views/Control.php:111, src/Admin/Views/Control.php:139, src/Admin/Views/Control.php:159, src/Admin/Views/Control.php:202, src/Admin/Views/Control.php:225, src/Admin/Views/Control.php:245, src/Admin/Views/Control.php:276, src/Admin/Views/Control.php:296, src/Admin/Views/Control.php:327, src/Admin/Views/Control.php:347, src/Admin/Views/Control.php:363, src/Admin/Views/Control.php:396, src/Admin/Views/Control.php:416, src/Admin/Views/Control.php:436, src/Admin/Views/Control.php:457, src/Admin/Views/Media.php:56, src/Admin/Views/Media.php:73, src/Admin/Views/Media.php:94, src/Admin/Views/Media.php:121, src/Admin/Views/Media.php:138, src/Admin/Views/Media.php:158, src/Admin/Views/Media.php:185, src/Admin/Views/Media.php:202, src/Admin/Views/Media.php:225, src/Admin/Views/Media.php:247, src/Admin/Views/Media.php:265, src/Admin/Views/Media.php:290, src/Admin/Views/Media.php:346, src/Admin/Views/Media.php:363, src/Admin/Views/Media.php:391, src/Admin/Views/Media.php:407, src/Admin/Views/Media.php:431, src/Admin/Views/SwitcherStyle.php:51, src/Admin/Views/SwitcherStyle.php:170, src/Admin/Views/SwitcherStyle.php:192, src/Admin/Views/SwitcherStyle.php:216, src/Admin/Views/SwitcherStyle.php:239, src/Admin/Views/SwitcherStyle.php:260, src/Admin/Views/SwitcherStyle.php:290, src/Admin/Views/SwitcherStyle.php:309, src/Admin/Views/SwitcherStyle.php:332, src/Admin/Views/SwitcherStyle.php:349, src/Admin/Views/SwitcherStyle.php:375, src/Admin/Views/SwitcherStyle.php:390, src/Admin/Views/SwitcherStyle.php:405, src/Admin/Views/SwitcherStyle.php:432, src/Admin/Views/SwitcherStyle.php:455, src/Admin/Views/SwitcherStyle.php:479, src/Admin/Views/SwitcherStyle.php:504, src/Admin/Views/SwitcherStyle.php:528, src/Admin/Views/SwitcherStyle.php:559, src/Admin/Views/SwitcherStyle.php:578, src/Admin/Views/SwitcherStyle.php:602, src/Admin/Views/SwitcherStyle.php:625, src/Admin/Views/SwitcherStyle.php:647, src/Admin/Views/SwitcherStyle.php:669, src/Admin/Views/SwitcherStyle.php:694, src/Admin/Views/SwitcherStyle.php:710
+msgid "Live Demo"
+msgstr ""
+
+#: src/Admin/Admin.php:309, src/Admin/Admin.php:310, src/Admin/ReviewNotice/ReviewNotice.php:70, src/Admin/ReviewNotice/ReviewNotice.php:71, src/Admin/Views/DarkifyOptions.php:28
+msgid "Darkify"
+msgstr ""
+
+#: src/Admin/Admin.php:319
+msgid "New Year Sale 🎄 Up To 70%% Off!"
+msgstr ""
+
+#: src/Admin/Admin.php:323
+msgid "New Year Sale 🎄 Up To 70% Off!"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:225
+msgid "Install Now"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:217
+msgid "Activate"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:233
+msgid "More Details"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:265
+msgid "Version:"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:274
+msgid "+ Active Installations"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:282
+msgid "Last Updated:"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:283
+msgid "ago"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:379
+msgid "Get Started"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:385
+msgid "Recommended"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:391
+msgid "Lite vs. Pro"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:397
+msgid "Pro Plugins"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:406
+msgid "🚀 Upgrading To Pro!"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:423
+msgid "Thank you for installing Darkify! This playlist will help you get started. Enjoy!"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:485
+msgid "Plugin Settings"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:493, src/Admin/Framework/fields/license/license.php:54
+msgid "Upgrade To Pro"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:504
+msgid "Documentation"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:506
+msgid "Explore Darkify’s features in our detailed documentation."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:513
+msgid "Technical Support"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:515
+msgid "For personalized assistance, contact our support team for quick help."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:522
+msgid "Hire Us!"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:524
+msgid "We are available for freelance work for any WordPress, React, NextJS projects. Click to contact us."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:554
+msgid "FEATURES"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:555
+msgid "Lite"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:556
+msgid "PRO"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:559
+msgid "All Free Version Features"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:565
+msgid "Instant Dark Mode"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:573
+msgid "Admin Dashboard Dark Mode"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:581
+msgid "Default Dark Theme"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:589
+msgid "Auto Dark Mode (OS-Based)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:597
+msgid "Scheduled Dark Mode ⏰"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:605
+msgid "Keyboard Shortcut Toggle"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:614
+msgid "Floating Dark Mode Switch"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:622
+msgid "Draggable Swatch Position"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:630
+msgid "Customizable Toggle Switch"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:638
+msgid "Navigation Menu Toggle"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:646
+msgid "Unlimited Navigation Menu Toggle"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:654
+msgid "Shortcode for Dark Mode"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:663
+msgid "Predefined & Custom Colors"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:671
+msgid "Color Presets"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:680
+msgid "Image Brightness & Contrast"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:688
+msgid "Video Enhancement"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:696
+msgid "Page Builder Integration"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:704
+msgid "Auto-Invert Images"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:712
+msgid "Replace Images in Dark Mode "
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:720
+msgid "Replace Videos in Dark Mode "
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:728
+msgid "Element-Specific Dark Mode "
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:736
+msgid "Post-Specific Dark Mode "
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:744
+msgid "Custom CSS for Dark Mode "
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:754
+msgid "Upgrade To PRO & Enjoy Advanced Features!"
+msgstr ""
+
+#. translators: %s: Number of people using Darkify.
+#: src/Admin/HelpPage/Help.php:758
+msgid "Already, %s websites are using Darkify to add dark mode — why not yours?"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:763
+msgid "Upgrade to Pro Now!"
+msgstr ""
+
+#. translators: %s: "Refund Policy" link.
+#: src/Admin/HelpPage/Help.php:768
+msgid "14-Day No-Questions-Asked %s"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:768
+msgid "Refund Policy"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:772
+msgid "See All Features"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:775
+msgid "Pro Live Demo"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:821
+msgid "This was the only plugin that solved the problem: menu button and good dark colors."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:826
+msgid "Albertmargeli"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:829
+msgid "Angusbreno"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:848
+msgid "Upgrade your Website with our High-quality Plugins!"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:853, src/Admin/HelpPage/Help.php:863, src/Admin/HelpPage/Help.php:873, src/Admin/HelpPage/Help.php:883, src/Admin/HelpPage/Help.php:893, src/Admin/HelpPage/Help.php:903
+msgid "View Details"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:856, src/Admin/Framework/Classes/DarkifyOptions.php:518
+msgid "Darkify dark mode plugin"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:857
+msgid "Darkify - WordPress Dark Mode Plugin"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:858
+msgid "Darkify – is an extremely advanced dark mode plugin for any WordPress website. The plugin has the option to enable a dark mode switcher for the front end and also WordPress admin."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:866
+msgid "WhatsApp Chat Help"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:867
+msgid "WhatsApp Chat Help - Chat Support Plugin For WordPress"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:868
+msgid "Whatsapp chat support is a WordPress plugin that allows website owners to easily add a WhatsApp chat button to their website."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:876
+msgid "Eventful"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:877
+msgid "Event Carousel, Event Slider, Event Grid, and Event List for The Events Calendar"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:878
+msgid "With \"Eventful,\" you can effortlessly create intelligent layouts for \"The Events Calendar\" plugin, effectively addressing and resolving compatibility issues that may arise."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:886, src/Admin/HelpPage/Help.php:887
+msgid "Domain For Sale"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:888
+msgid "The ultimate WordPress plugin for domain sales, appraisals, auctions, and marketplace management."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:896
+msgid "Greet - Video Bubble Plugin"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:897
+msgid "Greet - Video Bubble Plugin for WordPress"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:898
+msgid "Placing a video on websites can increase the sales of your services or products in a significant way. Greet is a professional video bubble plugin for showing a welcome video on your websites in a great and fun way."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:906
+msgid "Eventful for Elementor"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:907
+msgid "Eventful for Elementor - Events Showcase for The \"The Events Calendar\""
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:908
+msgid "Easily display events from The Events Calendar plugin with Elementor widgets, offering seamless customization and powerful layout options."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:921
+msgid "Made With"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:922
+msgid "By the Team"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:924
+msgid "ThemeAtelier"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:927
+msgid "Get connected with"
+msgstr ""
+
+#: src/Admin/ReviewNotice/ReviewNotice.php:70
+msgid "Enjoying"
+msgstr ""
+
+#: src/Admin/ReviewNotice/ReviewNotice.php:71
+msgid "We hope you had a wonderful experience using"
+msgstr ""
+
+#: src/Admin/ReviewNotice/ReviewNotice.php:71
+msgid "Please take a moment to leave a review on"
+msgstr ""
+
+#: src/Admin/ReviewNotice/ReviewNotice.php:71
+msgid "WordPress.org"
+msgstr ""
+
+#: src/Admin/ReviewNotice/ReviewNotice.php:72
+msgid "Your positive review will help us improve. Thank you!"
+msgstr ""
+
+#: src/Admin/ReviewNotice/ReviewNotice.php:75
+msgid "Ok, you deserve"
+msgstr ""
+
+#: src/Admin/ReviewNotice/ReviewNotice.php:76
+msgid "Nope, maybe later"
+msgstr ""
+
+#: src/Admin/ReviewNotice/ReviewNotice.php:78
+msgid "Never show again"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:29
+msgid "ADVANCED"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:36
+msgid "HTML/CSS Restriction"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:43
+msgid "Allow Only Elements"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:46
+msgid "Dark mode will be applied only to these elements."
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:50, src/Admin/Views/AdvancedSettings.php:71, src/Admin/Views/AdvancedSettings.php:92, src/Admin/Views/AdvancedSettings.php:111, src/Admin/Views/AdvancedSettings.php:142, src/Admin/Views/AdvancedSettings.php:164, src/Admin/Views/AdvancedSettings.php:191, src/Admin/Views/AdvancedSettings.php:212, src/Admin/Views/AdvancedSettings.php:237, src/Admin/Views/AdvancedSettings.php:261, src/Admin/Views/AdvancedSettings.php:281, src/Admin/Views/AdvancedSettings.php:306, src/Admin/Views/AdvancedSettings.php:322, src/Admin/Views/ColorControl.php:53, src/Admin/Views/ColorControl.php:137, src/Admin/Views/ColorControl.php:160, src/Admin/Views/ColorControl.php:186, src/Admin/Views/ColorControl.php:213, src/Admin/Views/ColorControl.php:230, src/Admin/Views/ColorControl.php:260, src/Admin/Views/ColorControl.php:284, src/Admin/Views/ColorControl.php:311, src/Admin/Views/ColorControl.php:338, src/Admin/Views/ColorControl.php:355, src/Admin/Views/ColorControl.php:384, src/Admin/Views/ColorControl.php:407, src/Admin/Views/ColorControl.php:434, src/Admin/Views/ColorControl.php:462, src/Admin/Views/ColorControl.php:479, src/Admin/Views/ColorControl.php:509, src/Admin/Views/ColorControl.php:534, src/Admin/Views/ColorControl.php:561, src/Admin/Views/ColorControl.php:589, src/Admin/Views/ColorControl.php:605, src/Admin/Views/ColorControl.php:633, src/Admin/Views/ColorControl.php:656, src/Admin/Views/ColorControl.php:683, src/Admin/Views/ColorControl.php:712, src/Admin/Views/ColorControl.php:730, src/Admin/Views/ColorControl.php:759, src/Admin/Views/ColorControl.php:783, src/Admin/Views/ColorControl.php:811, src/Admin/Views/ColorControl.php:839, src/Admin/Views/ColorControl.php:856, src/Admin/Views/ColorControl.php:893, src/Admin/Views/ColorControl.php:912, src/Admin/Views/Control.php:58, src/Admin/Views/Control.php:77, src/Admin/Views/Control.php:95, src/Admin/Views/Control.php:114, src/Admin/Views/Control.php:142, src/Admin/Views/Control.php:162, src/Admin/Views/Control.php:205, src/Admin/Views/Control.php:228, src/Admin/Views/Control.php:248, src/Admin/Views/Control.php:279, src/Admin/Views/Control.php:299, src/Admin/Views/Control.php:330, src/Admin/Views/Control.php:350, src/Admin/Views/Control.php:366, src/Admin/Views/Control.php:399, src/Admin/Views/Control.php:419, src/Admin/Views/Control.php:439, src/Admin/Views/Control.php:460, src/Admin/Views/Media.php:58, src/Admin/Views/Media.php:75, src/Admin/Views/Media.php:96, src/Admin/Views/Media.php:123, src/Admin/Views/Media.php:140, src/Admin/Views/Media.php:160, src/Admin/Views/Media.php:187, src/Admin/Views/Media.php:204, src/Admin/Views/Media.php:227, src/Admin/Views/Media.php:249, src/Admin/Views/Media.php:267, src/Admin/Views/Media.php:293, src/Admin/Views/Media.php:348, src/Admin/Views/Media.php:365, src/Admin/Views/Media.php:393, src/Admin/Views/Media.php:409, src/Admin/Views/Media.php:433, src/Admin/Views/SwitcherStyle.php:54, src/Admin/Views/SwitcherStyle.php:172, src/Admin/Views/SwitcherStyle.php:195, src/Admin/Views/SwitcherStyle.php:218, src/Admin/Views/SwitcherStyle.php:242, src/Admin/Views/SwitcherStyle.php:263, src/Admin/Views/SwitcherStyle.php:293, src/Admin/Views/SwitcherStyle.php:312, src/Admin/Views/SwitcherStyle.php:335, src/Admin/Views/SwitcherStyle.php:351, src/Admin/Views/SwitcherStyle.php:378, src/Admin/Views/SwitcherStyle.php:393, src/Admin/Views/SwitcherStyle.php:408, src/Admin/Views/SwitcherStyle.php:435, src/Admin/Views/SwitcherStyle.php:458, src/Admin/Views/SwitcherStyle.php:482, src/Admin/Views/SwitcherStyle.php:507, src/Admin/Views/SwitcherStyle.php:531, src/Admin/Views/SwitcherStyle.php:561, src/Admin/Views/SwitcherStyle.php:581, src/Admin/Views/SwitcherStyle.php:604, src/Admin/Views/SwitcherStyle.php:627, src/Admin/Views/SwitcherStyle.php:649, src/Admin/Views/SwitcherStyle.php:671, src/Admin/Views/SwitcherStyle.php:696, src/Admin/Views/SwitcherStyle.php:712
+msgid "Open Docs"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:52, src/Admin/Views/AdvancedSettings.php:95
+msgid "Enter comma-separated HTML tags, CSS classes, or CSS IDs. Example: div, #site-header, .my-footer"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:64
+msgid "Force Design Correction"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:67
+msgid "Force Darkify to preserve layout and readability when background or text colors are modified on allowed elements."
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:75, src/Admin/Views/AdvancedSettings.php:115, src/Admin/Views/AdvancedSettings.php:264, src/Admin/Views/Control.php:208, src/Admin/Views/Control.php:231, src/Admin/Views/Control.php:282, src/Admin/Views/SwitcherStyle.php:564
+msgid "Yes"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:76, src/Admin/Views/AdvancedSettings.php:116, src/Admin/Views/AdvancedSettings.php:265, src/Admin/Views/Control.php:209, src/Admin/Views/Control.php:232, src/Admin/Views/Control.php:283, src/Admin/Views/SwitcherStyle.php:565
+msgid "No"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:85
+msgid "Disallowed Elements"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:88
+msgid "Dark mode will NOT be applied to the elements."
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:105
+msgid "Force To Correct"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:107
+msgid "Force Darkify to keep the design correct when background or text colors do not work properly for disallowed elements."
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:123
+msgid "Page/Posts Restriction"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:128
+msgid "Pages Restriction"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:133
+msgid "Allow Only Pages"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:136
+msgid "Dark mode will be applied only to the selected pages."
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:138
+msgid "Choose only the pages where dark mode and the floating switch should work. Dark mode will not be applied to any other pages."
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:144, src/Admin/Views/AdvancedSettings.php:168
+msgid "Select pages"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:155, src/Admin/Views/Control.php:452
+msgid "Disallowed Pages"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:158
+msgid "Dark mode will not be applied to these pages."
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:160
+msgid "Choose the pages where dark mode and the floating switch should not work. Dark mode will work on all other pages."
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:177
+msgid "Posts Restriction"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:182
+msgid "Allow Only Posts"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:185
+msgid "Dark mode will be applied only to these posts."
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:187
+msgid "Choose only the posts where dark mode and the floating switch should work. Dark mode will not be applied to any other posts."
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:194, src/Admin/Views/AdvancedSettings.php:214
+msgid "Select posts"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:203
+msgid "Disallowed Posts"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:206
+msgid "Dark mode will not be applied to these posts."
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:208
+msgid "Choose the posts where dark mode and the floating switch cannot work. Other posts will be able to process dark mode."
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:224
+msgid "Custom CSS"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:230
+msgid "Dark Mode CSS"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:233
+msgid "The CSS code will only be applied when dark mode is active."
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:248
+msgid "CSS Rules"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:252
+msgid "CSS rules will be applied to all child elements of the specified CSS selectors."
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:255
+msgid "Custom CSS selectors are automatically treated as Disallowed Elements. To override this behavior, use the :not-disallowed pseudo-class. Example: body:not-disallowed { ... }"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:272
+msgid "Normal Mode CSS"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:275
+msgid "The CSS code will be applied in both normal mode and dark mode."
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:292
+msgid "Extras"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:299
+msgid "Clean-up Data on Deletion"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:302
+msgid "Enable this option to completely remove all Darkify data when the plugin is deleted."
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:312
+msgid "Backup"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:315
+msgid "Backup and Restore Settings"
+msgstr ""
+
+#: src/Admin/Views/AdvancedSettings.php:318
+msgid "Use these options to back up your settings for safekeeping or restore them when needed. You can export your current settings as a .json file and import it anytime to restore your configuration."
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:31
+msgid "COLORS"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:39
+msgid "Preset"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:46
+msgid "Choose a Preset"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:49
+msgid "Choose from pre-made dark mode color presets."
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:59
+msgid "Carbon Mist"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:64
+msgid "Midnight Reverie"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:69
+msgid "Verdant Depths"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:74
+msgid "Celestial Tide"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:79
+msgid "Emberwood"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:84
+msgid "Glacier Drift"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:90
+msgid "Indigo Veil"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:96
+msgid "Duskmire"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:102
+msgid "Tidal Frost"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:108
+msgid "Blue Bastion"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:114
+msgid "Crimson Veil"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:123
+msgid "Customize Selected Preset"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:130, src/Admin/Views/ColorControl.php:235, src/Admin/Views/ColorControl.php:253, src/Admin/Views/ColorControl.php:359, src/Admin/Views/ColorControl.php:377, src/Admin/Views/ColorControl.php:483, src/Admin/Views/ColorControl.php:502, src/Admin/Views/ColorControl.php:609, src/Admin/Views/ColorControl.php:626, src/Admin/Views/ColorControl.php:752, src/Admin/Views/ColorControl.php:861, src/Admin/Views/SwitcherStyle.php:354
+msgid "Background"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:133
+msgid "Set the background colors used when dark mode is enabled on your website."
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:140, src/Admin/Views/ColorControl.php:264, src/Admin/Views/ColorControl.php:387, src/Admin/Views/ColorControl.php:515, src/Admin/Views/ColorControl.php:636
+msgid "Primary"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:141, src/Admin/Views/ColorControl.php:265, src/Admin/Views/ColorControl.php:388, src/Admin/Views/ColorControl.php:516, src/Admin/Views/ColorControl.php:637
+msgid "Secondary"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:153, src/Admin/Views/ColorControl.php:277, src/Admin/Views/ColorControl.php:400, src/Admin/Views/ColorControl.php:527, src/Admin/Views/ColorControl.php:649, src/Admin/Views/ColorControl.php:776
+msgid "Text"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:156, src/Admin/Views/ColorControl.php:403, src/Admin/Views/ColorControl.php:652, src/Admin/Views/ColorControl.php:779
+msgid "Set the text color of your website when dark mode is enabled."
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:166, src/Admin/Views/ColorControl.php:234, src/Admin/Views/ColorControl.php:288, src/Admin/Views/ColorControl.php:358, src/Admin/Views/ColorControl.php:410, src/Admin/Views/ColorControl.php:482, src/Admin/Views/ColorControl.php:537, src/Admin/Views/ColorControl.php:608, src/Admin/Views/ColorControl.php:659, src/Admin/Views/ColorControl.php:786, src/Admin/Views/ColorControl.php:860
+msgid "Text Color"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:167, src/Admin/Views/ColorControl.php:289, src/Admin/Views/ColorControl.php:411, src/Admin/Views/ColorControl.php:538, src/Admin/Views/ColorControl.php:660, src/Admin/Views/ColorControl.php:787
+msgid "Link Color"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:168, src/Admin/Views/ColorControl.php:290, src/Admin/Views/ColorControl.php:412, src/Admin/Views/ColorControl.php:539, src/Admin/Views/ColorControl.php:661, src/Admin/Views/ColorControl.php:788
+msgid "Link Hover Color"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:179, src/Admin/Views/ColorControl.php:304, src/Admin/Views/ColorControl.php:427, src/Admin/Views/ColorControl.php:554, src/Admin/Views/ColorControl.php:676, src/Admin/Views/ColorControl.php:804
+msgid "Input"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:182, src/Admin/Views/ColorControl.php:557, src/Admin/Views/ColorControl.php:679, src/Admin/Views/ColorControl.php:807
+msgid "Set the input field colors of your website when dark mode is enabled."
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:192, src/Admin/Views/ColorControl.php:315, src/Admin/Views/ColorControl.php:438, src/Admin/Views/ColorControl.php:565, src/Admin/Views/ColorControl.php:687, src/Admin/Views/ColorControl.php:814
+msgid "Input Text"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:193, src/Admin/Views/ColorControl.php:316, src/Admin/Views/ColorControl.php:439, src/Admin/Views/ColorControl.php:566, src/Admin/Views/ColorControl.php:688, src/Admin/Views/ColorControl.php:815
+msgid "Input Placeholder"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:194, src/Admin/Views/ColorControl.php:317, src/Admin/Views/ColorControl.php:440, src/Admin/Views/ColorControl.php:567, src/Admin/Views/ColorControl.php:689, src/Admin/Views/ColorControl.php:816
+msgid "Input Background"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:206, src/Admin/Views/ColorControl.php:331, src/Admin/Views/ColorControl.php:455, src/Admin/Views/ColorControl.php:582, src/Admin/Views/ColorControl.php:705, src/Admin/Views/ColorControl.php:832
+msgid "Border"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:209, src/Admin/Views/ColorControl.php:334, src/Admin/Views/ColorControl.php:458, src/Admin/Views/ColorControl.php:585, src/Admin/Views/ColorControl.php:708, src/Admin/Views/ColorControl.php:835
+msgid "Set the border color of your website when dark mode is enabled."
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:223, src/Admin/Views/ColorControl.php:348, src/Admin/Views/ColorControl.php:472, src/Admin/Views/ColorControl.php:599, src/Admin/Views/ColorControl.php:722, src/Admin/Views/ColorControl.php:723, src/Admin/Views/ColorControl.php:849
+msgid "Button"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:226, src/Admin/Views/ColorControl.php:351, src/Admin/Views/ColorControl.php:475, src/Admin/Views/ColorControl.php:601, src/Admin/Views/ColorControl.php:852
+msgid "Set the button colors of your website when dark mode is enabled."
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:236, src/Admin/Views/ColorControl.php:360, src/Admin/Views/ColorControl.php:484, src/Admin/Views/ColorControl.php:610, src/Admin/Views/ColorControl.php:862
+msgid "Hover Text Color"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:237, src/Admin/Views/ColorControl.php:361, src/Admin/Views/ColorControl.php:485, src/Admin/Views/ColorControl.php:611, src/Admin/Views/ColorControl.php:736, src/Admin/Views/ColorControl.php:863
+msgid "Hover Background"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:256, src/Admin/Views/ColorControl.php:380, src/Admin/Views/ColorControl.php:505, src/Admin/Views/ColorControl.php:629, src/Admin/Views/ColorControl.php:755
+msgid "Set the background color of your website when dark mode is enabled."
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:280, src/Admin/Views/ColorControl.php:530
+msgid "Set the text and link colors of your website when dark mode is enabled."
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:307, src/Admin/Views/ColorControl.php:430
+msgid "Set the input field color of your website when dark mode is enabled."
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:726
+msgid "Set the color of buttons on your website when dark mode is enabled."
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:733
+msgid "Button Text"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:734
+msgid "Button Background"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:735
+msgid "Hover Text"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:762
+msgid "Primary BG"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:763
+msgid "Secondary BG"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:880
+msgid "Scroll Bar"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:886
+msgid "Enable Dark Mode on Scrollbar"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:889
+msgid "Enable dark mode styling for the website scrollbar."
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:896, src/Admin/Views/Control.php:60, src/Admin/Views/Control.php:79, src/Admin/Views/Control.php:97, src/Admin/Views/Control.php:116, src/Admin/Views/Control.php:144, src/Admin/Views/Control.php:401, src/Admin/Views/Control.php:421, src/Admin/Views/Control.php:441, src/Admin/Views/Media.php:61, src/Admin/Views/Media.php:126, src/Admin/Views/Media.php:190, src/Admin/Views/Media.php:230, src/Admin/Views/Media.php:252, src/Admin/Views/Media.php:351, src/Admin/Views/Media.php:396, src/Admin/Views/SwitcherStyle.php:295, src/Admin/Views/SwitcherStyle.php:698, src/Admin/Views/SwitcherStyle.php:715, src/Admin/Framework/fields/sorter/sorter.php:23
+msgid "Enabled"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:897, src/Admin/Views/Control.php:61, src/Admin/Views/Control.php:80, src/Admin/Views/Control.php:98, src/Admin/Views/Control.php:117, src/Admin/Views/Control.php:145, src/Admin/Views/Control.php:402, src/Admin/Views/Control.php:422, src/Admin/Views/Control.php:442, src/Admin/Views/Media.php:62, src/Admin/Views/Media.php:127, src/Admin/Views/Media.php:191, src/Admin/Views/Media.php:231, src/Admin/Views/Media.php:253, src/Admin/Views/Media.php:352, src/Admin/Views/Media.php:397, src/Admin/Views/SwitcherStyle.php:296, src/Admin/Views/SwitcherStyle.php:699, src/Admin/Views/SwitcherStyle.php:716, src/Admin/Framework/fields/sorter/sorter.php:24
+msgid "Disabled"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:905
+msgid "Scrollbar Color"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:908
+msgid "Set the track and thumb background colors of the scrollbar when dark mode is enabled."
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:916
+msgid "Track Background"
+msgstr ""
+
+#: src/Admin/Views/ColorControl.php:917
+msgid "Thumb Background"
+msgstr ""
+
+#: src/Admin/Views/Control.php:31
+msgid "CONTROLS"
+msgstr ""
+
+#: src/Admin/Views/Control.php:36
+msgid "<h3>Things Not Working as Expected?</h3>Every theme and page layout is built differently. If a section doesn’t turn dark, it’s usually using a background image, inline style, or custom CSS. Use Darkify’s control settings (color overrides, image filters, exclusions, or custom CSS) to fine-tune the result. If you still need help, <a href=\"https://wordpress.org/support/plugin/darkify/#new-topic-0\" target=\"_blank\">create a support topic</a> anytime—we’re happy to assist."
+msgstr ""
+
+#: src/Admin/Views/Control.php:43
+msgid "Frontend"
+msgstr ""
+
+#: src/Admin/Views/Control.php:48
+msgid "Basic Controls"
+msgstr ""
+
+#: src/Admin/Views/Control.php:53
+msgid "Frontend Dark Mode"
+msgstr ""
+
+#: src/Admin/Views/Control.php:55
+msgid "Show the dark mode floating switch on your website frontend."
+msgstr ""
+
+#: src/Admin/Views/Control.php:68
+msgid "Default Dark Mode"
+msgstr ""
+
+#: src/Admin/Views/Control.php:71
+msgid "Enable dark mode by default on your website."
+msgstr ""
+
+#: src/Admin/Views/Control.php:86
+msgid "OS Aware Dark Mode"
+msgstr ""
+
+#: src/Admin/Views/Control.php:89
+msgid "Toggle dark mode based on the user’s device or operating system preference."
+msgstr ""
+
+#: src/Admin/Views/Control.php:105
+msgid "Keyboard Shortcut"
+msgstr ""
+
+#: src/Admin/Views/Control.php:108
+msgid "Toggle dark mode using a keyboard shortcut. Use Ctrl + Alt + D on Windows, and Control + Option + D on macOS."
+msgstr ""
+
+#: src/Admin/Views/Control.php:123
+msgid "Advanced Controls"
+msgstr ""
+
+#: src/Admin/Views/Control.php:133
+msgid "Time Based Auto Dark Mode"
+msgstr ""
+
+#: src/Admin/Views/Control.php:136
+msgid "Automatically enable dark mode based on the user’s local time."
+msgstr ""
+
+#: src/Admin/Views/Control.php:153
+msgid "Pick a Time"
+msgstr ""
+
+#: src/Admin/Views/Control.php:156
+msgid "Set the exact start and end times when dark mode should be automatically enabled or disabled."
+msgstr ""
+
+#: src/Admin/Views/Control.php:168, src/Admin/Views/Control.php:169, src/Admin/Framework/fields/background/background.php:79, src/Admin/Framework/fields/date/date.php:33, src/Admin/Framework/fields/datetime/datetime.php:38
+msgid "From"
+msgstr ""
+
+#: src/Admin/Views/Control.php:180, src/Admin/Views/Control.php:181, src/Admin/Framework/fields/background/background.php:102, src/Admin/Framework/fields/date/date.php:34, src/Admin/Framework/fields/datetime/datetime.php:39
+msgid "To"
+msgstr ""
+
+#: src/Admin/Views/Control.php:196
+msgid "Hide Dark Mode Switch on Desktop"
+msgstr ""
+
+#: src/Admin/Views/Control.php:199
+msgid "Hide the dark mode floating switch when users are browsing on a desktop or laptop."
+msgstr ""
+
+#: src/Admin/Views/Control.php:219
+msgid "Hide Dark Mode on Mobile"
+msgstr ""
+
+#: src/Admin/Views/Control.php:222
+msgid "Hide the dark mode floating switch when users are browsing on mobile devices."
+msgstr ""
+
+#: src/Admin/Views/Control.php:238
+msgid "Hide Detection Method"
+msgstr ""
+
+#: src/Admin/Views/Control.php:242
+msgid "Choose how mobile devices are detected: by User Agent, by Screen Size, or use Both for maximum accuracy."
+msgstr ""
+
+#: src/Admin/Views/Control.php:252
+msgid "User Agent"
+msgstr ""
+
+#: src/Admin/Views/Control.php:253
+msgid "Screen Size"
+msgstr ""
+
+#: src/Admin/Views/Control.php:254
+msgid "Both"
+msgstr ""
+
+#: src/Admin/Views/Control.php:269
+msgid "Show Switch in Menu"
+msgstr ""
+
+#: src/Admin/Views/Control.php:273
+msgid "Show the dark mode toggle switch in a selected menu."
+msgstr ""
+
+#: src/Admin/Views/Control.php:289
+msgid "Menu Switch Settings"
+msgstr ""
+
+#: src/Admin/Views/Control.php:293
+msgid "Configure menu switch options and placement for your site."
+msgstr ""
+
+#. translators: %s: URL to the Darkify Pro pricing page.
+#: src/Admin/Views/Control.php:304
+msgid "Want to use the switch in an unlimited number of menus? <a target=\"_blank\" href=\"%s\"><strong>Upgrade to Pro</strong></a>."
+msgstr ""
+
+#: src/Admin/Views/Control.php:321
+msgid "Select Menu"
+msgstr ""
+
+#: src/Admin/Views/Control.php:324
+msgid "Choose a menu from the dropdown list."
+msgstr ""
+
+#: src/Admin/Views/Control.php:332
+msgid "You have not created a menu yet. If you are using a Full Site Editing (FSE) theme, copy the shortcode below and paste it where you want the switch to appear."
+msgstr ""
+
+#: src/Admin/Views/Control.php:341
+msgid "Shortcode for Menu"
+msgstr ""
+
+#: src/Admin/Views/Control.php:344
+msgid "You can customize the shortcode options based on your preference."
+msgstr ""
+
+#: src/Admin/Views/Control.php:357
+msgid "Select Menu Position"
+msgstr ""
+
+#: src/Admin/Views/Control.php:360
+msgid "Choose where the dark mode switch should appear in the menu."
+msgstr ""
+
+#: src/Admin/Views/Control.php:370
+msgid "After"
+msgstr ""
+
+#: src/Admin/Views/Control.php:371
+msgid "Before"
+msgstr ""
+
+#: src/Admin/Views/Control.php:384
+msgid "Admin"
+msgstr ""
+
+#: src/Admin/Views/Control.php:390
+msgid "Admin Panel Dark Mode"
+msgstr ""
+
+#: src/Admin/Views/Control.php:393
+msgid "Enable dark mode in the WordPress admin dashboard."
+msgstr ""
+
+#: src/Admin/Views/Control.php:410
+msgid "Block Editor Dark Mode"
+msgstr ""
+
+#: src/Admin/Views/Control.php:413
+msgid "Enable the dark mode switch in the block editor to toggle between dark and light mode."
+msgstr ""
+
+#: src/Admin/Views/Control.php:430
+msgid "Classic Editor Dark Mode"
+msgstr ""
+
+#: src/Admin/Views/Control.php:433
+msgid "Enable the dark mode switch in the classic editor to toggle between dark and light modes."
+msgstr ""
+
+#: src/Admin/Views/Control.php:454
+msgid "If an admin page URL looks like http://example.com/wp-admin/admin.php?page=darkify, then \"darkify\" is the page slug."
+msgstr ""
+
+#: src/Admin/Views/Control.php:462
+msgid "Enter comma-separated page slugs. Example: darkify-dashboard, elementor"
+msgstr ""
+
+#: src/Admin/Views/DarkifyOptions.php:32
+msgid "Darkify "
+msgstr ""
+
+#: src/Admin/Views/DarkifyOptions.php:33
+msgid "Thank you for using our plugin"
+msgstr ""
+
+#: src/Admin/Views/DarkifyOptions.php:57
+msgid "HELP"
+msgstr ""
+
+#: src/Admin/Views/License.php:31
+msgid "LICENSE"
+msgstr ""
+
+#: src/Admin/Views/Media.php:31
+msgid "Media"
+msgstr ""
+
+#: src/Admin/Views/Media.php:40
+msgid "Image Controls"
+msgstr ""
+
+#: src/Admin/Views/Media.php:51
+msgid "Low Brightness Images"
+msgstr ""
+
+#: src/Admin/Views/Media.php:54
+msgid "Enable a low-brightness effect for images when dark mode is active."
+msgstr ""
+
+#: src/Admin/Views/Media.php:69, src/Admin/Views/Media.php:359
+msgid "Brightness Level"
+msgstr ""
+
+#: src/Admin/Views/Media.php:71
+msgid "Adjust the brightness level for images in dark mode."
+msgstr ""
+
+#: src/Admin/Views/Media.php:89, src/Admin/Views/Media.php:154
+msgid "Exclude Images"
+msgstr ""
+
+#: src/Admin/Views/Media.php:92
+msgid "Exclude specific images from brightness adjustments in dark mode."
+msgstr ""
+
+#: src/Admin/Views/Media.php:98
+msgid "Enter image URLs to exclude (comma-separated or one per line)."
+msgstr ""
+
+#: src/Admin/Views/Media.php:116
+msgid "Grayscale Images"
+msgstr ""
+
+#: src/Admin/Views/Media.php:119
+msgid "Enable grayscale effect for images when dark mode is enabled."
+msgstr ""
+
+#: src/Admin/Views/Media.php:133, src/Admin/Views/Media.php:403
+msgid "Grayscale Level"
+msgstr ""
+
+#: src/Admin/Views/Media.php:136
+msgid "Adjust the grayscale level for images in dark mode."
+msgstr ""
+
+#: src/Admin/Views/Media.php:156
+msgid "Exclude grayscale effects for specific images."
+msgstr ""
+
+#: src/Admin/Views/Media.php:162
+msgid "Enter image URLs (comma-separated or one per line) to exclude from grayscale effects."
+msgstr ""
+
+#: src/Admin/Views/Media.php:181
+msgid "Darken Background Images"
+msgstr ""
+
+#: src/Admin/Views/Media.php:183
+msgid "Enable background darkening effect in dark mode."
+msgstr ""
+
+#: src/Admin/Views/Media.php:198
+msgid "Darkening Level"
+msgstr ""
+
+#: src/Admin/Views/Media.php:200
+msgid "Adjust the darkening level for background images in dark mode."
+msgstr ""
+
+#: src/Admin/Views/Media.php:220
+msgid "Invert Inline SVGs"
+msgstr ""
+
+#: src/Admin/Views/Media.php:223
+msgid "Enable automatic inversion of inline SVG images in dark mode."
+msgstr ""
+
+#: src/Admin/Views/Media.php:243
+msgid "Invert Specific Images"
+msgstr ""
+
+#: src/Admin/Views/Media.php:245
+msgid "Enable image inversion for specific images in dark mode."
+msgstr ""
+
+#: src/Admin/Views/Media.php:261
+msgid "Image URLs"
+msgstr ""
+
+#: src/Admin/Views/Media.php:263
+msgid "Apply inversion to specific images, SVGs, or backgrounds."
+msgstr ""
+
+#: src/Admin/Views/Media.php:269
+msgid "Enter URLs (comma-separated or one per line) for images, SVGs, or background images to apply inversion."
+msgstr ""
+
+#: src/Admin/Views/Media.php:284
+msgid "Replace Images"
+msgstr ""
+
+#: src/Admin/Views/Media.php:287
+msgid "Replace specified images when dark mode is active."
+msgstr ""
+
+#: src/Admin/Views/Media.php:301
+msgid "Normal Mode Image"
+msgstr ""
+
+#: src/Admin/Views/Media.php:302, src/Admin/Views/Media.php:312
+msgid "Image URL"
+msgstr ""
+
+#: src/Admin/Views/Media.php:303, src/Admin/Views/Media.php:313
+msgid "Add Image"
+msgstr ""
+
+#: src/Admin/Views/Media.php:304, src/Admin/Views/Media.php:314
+msgid "Remove Image"
+msgstr ""
+
+#: src/Admin/Views/Media.php:311
+msgid "Dark Mode Image"
+msgstr ""
+
+#: src/Admin/Views/Media.php:329
+msgid "Video Controls"
+msgstr ""
+
+#: src/Admin/Views/Media.php:341
+msgid "Low Brightness Videos"
+msgstr ""
+
+#: src/Admin/Views/Media.php:344
+msgid "Enable brightness effect for videos in dark mode."
+msgstr ""
+
+#: src/Admin/Views/Media.php:361
+msgid "Adjust the brightness level for videos in dark mode."
+msgstr ""
+
+#: src/Admin/Views/Media.php:386
+msgid "Grayscale Videos"
+msgstr ""
+
+#: src/Admin/Views/Media.php:389
+msgid "Enable grayscale effect for videos in dark mode."
+msgstr ""
+
+#: src/Admin/Views/Media.php:405
+msgid "Adjust the grayscale level for videos in dark mode."
+msgstr ""
+
+#: src/Admin/Views/Media.php:427
+msgid "Replace Videos"
+msgstr ""
+
+#: src/Admin/Views/Media.php:429
+msgid "Replace specified videos (self-hosted, YouTube, Vimeo, or Dailymotion) when dark mode is active."
+msgstr ""
+
+#: src/Admin/Views/Media.php:441
+msgid "Normal Mode Video"
+msgstr ""
+
+#: src/Admin/Views/Media.php:442, src/Admin/Views/Media.php:453
+msgid "Video URL"
+msgstr ""
+
+#: src/Admin/Views/Media.php:443, src/Admin/Views/Media.php:454
+msgid "Add Video"
+msgstr ""
+
+#: src/Admin/Views/Media.php:444, src/Admin/Views/Media.php:455
+msgid "Remove Video"
+msgstr ""
+
+#: src/Admin/Views/Media.php:452
+msgid "Dark Mode Video"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:31
+msgid "SWITCHES"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:39
+msgid "Customization"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:45, src/Admin/Views/SwitcherStyle.php:326
+msgid "Switch Toggler"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:48, src/Admin/Views/SwitcherStyle.php:329
+msgid "Choose the default floating switch toggler."
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:60
+msgid "Classic"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:66
+msgid "Expand"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:72
+msgid "Inner Moon"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:78
+msgid "Within"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:83
+msgid "Orbit"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:89
+msgid "Around"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:96
+msgid "Dark Side"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:103
+msgid "Horizon"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:110
+msgid "Eclipse"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:117
+msgid "Lightbulb"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:124
+msgid "Dark Inner"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:131
+msgid "Half Sun"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:138
+msgid "Simple"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:144
+msgid "Duality"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:150
+msgid "Dual"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:156
+msgid "Shift"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:166
+msgid "Switch Background"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:168
+msgid "Customize the floating switch background to match your design."
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:175, src/Admin/Views/SwitcherStyle.php:222
+msgid "Light Mode"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:176, src/Admin/Views/SwitcherStyle.php:223
+msgid "Dark Mode"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:186
+msgid "Switch Size"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:189
+msgid "Customize the floating switch width and height as needed."
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:197
+msgid "Width"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:198
+msgid "Height"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:212
+msgid "Switch Icon Color"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:214
+msgid "Customize the floating switch icon color as needed."
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:233
+msgid "Switch Icon Size"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:236
+msgid "Customize the selected switch icon size."
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:254
+msgid "Switch Border"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:257
+msgid "Customize the floating switch border and border radius."
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:284
+msgid "Tooltip on Floating Switch"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:287
+msgid "Display a tooltip hint on the dark mode floating switch."
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:303
+msgid "Tooltip Position"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:306
+msgid "Choose where the tooltip should appear relative to the floating switch."
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:315
+msgid "Left"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:316
+msgid "Right"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:317
+msgid "Top"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:318
+msgid "Bottom"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:337, src/Frontend/Templates/views/switch.php:102
+msgid "Toggle Dark Mode"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:344
+msgid "Tooltip Color"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:347
+msgid "Customize the tooltip colors and appearance."
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:355, src/Admin/Framework/fields/background/background.php:336
+msgid "Color"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:369
+msgid "Alternative Dark Mode Switch"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:372
+msgid "Enter comma-separated CSS class or ID selectors to use them as alternative dark mode switches."
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:380
+msgid "e.g., .my-dark-switch, #dark-mode-toggle"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:385, src/Admin/Views/SwitcherStyle.php:400
+msgid "Switcher Shortcode"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:387
+msgid "Copy this shortcode and place it on any page or post to display the switcher. You can customize all values, including Switcher styles 1–5, which are available in the current version of the plugin."
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:402
+msgid "Copy this shortcode and place it on any page or post to display the switcher. You can customize all available options, including switch styles 1–5, which are available in the current version of the plugin."
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:415
+msgid "Positioning"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:426
+msgid "Switch Position"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:429
+msgid "Choose the screen position where the floating switch should be displayed."
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:438, src/Admin/Views/SwitcherStyle.php:585
+msgid "Bottom Right"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:439, src/Admin/Views/SwitcherStyle.php:586
+msgid "Bottom Left"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:440, src/Admin/Views/SwitcherStyle.php:587
+msgid "Top Right"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:441, src/Admin/Views/SwitcherStyle.php:588
+msgid "Top Left"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:448
+msgid "Margin From Top Right"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:452
+msgid "Customize default margin from the top right of the Floating Switch."
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:473
+msgid "Margin from Top Left"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:476
+msgid "Customize the default margin from the top-left position of the floating switch."
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:497
+msgid "Margin From Bottom Right"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:501
+msgid "Customize the default margin from the bottom-right position of the floating switch."
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:522
+msgid "Margin from Bottom Left"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:525
+msgid "Customize the default margin from the bottom-left position of the floating switch."
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:554
+msgid "Different Switch Position on Mobile"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:557
+msgid "Choose whether the floating switch should be displayed in a different position on mobile devices."
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:571
+msgid "Switch Position on Mobile"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:575
+msgid "Choose the screen position where the floating switch should be displayed on mobile devices."
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:597
+msgid "Margin from Top Right on Mobile"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:600
+msgid "Adjust the default margin from the top-right position of the floating switch on mobile devices."
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:620
+msgid "Margin from Top Left on Mobile"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:623
+msgid "Adjust the default margin from the top-left position of the floating switch on mobile devices."
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:642
+msgid "Margin from Bottom Right on Mobile"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:645
+msgid "Adjust the default margin from the bottom-right position of the floating switch on mobile devices."
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:664
+msgid "Margin from Bottom Left on Mobile"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:667
+msgid "Adjust the default margin from the bottom-left position of the floating switch on mobile devices."
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:688
+msgid "Absolute Switch Position"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:692
+msgid "Enable this option to allow the floating switch to scroll along with the page."
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:705
+msgid "Draggable Position Change"
+msgstr ""
+
+#: src/Admin/Views/SwitcherStyle.php:708
+msgid "Enable this option to allow users to change the floating switch position by dragging it."
+msgstr ""
+
+#: src/Admin/Framework/Classes/Darkify.php:461
+msgid "Are you sure?"
+msgstr ""
+
+#. translators: %s: modify typing text.
+#: src/Admin/Framework/Classes/Darkify.php:464
+msgid "Please enter %s or more characters"
+msgstr ""
+
+#: src/Admin/Framework/Classes/Darkify.php:465
+msgid "Searching..."
+msgstr ""
+
+#: src/Admin/Framework/Classes/Darkify.php:466
+msgid "No results found."
+msgstr ""
+
+#: src/Admin/Framework/Classes/Darkify.php:523
+msgid "Oops! Not allowed."
+msgstr ""
+
+#: src/Admin/Framework/Classes/Darkify.php:605, src/Admin/Framework/Classes/Darkify.php:602
+msgid "Field not found!"
+msgstr ""
+
+#: src/Admin/Framework/Classes/DarkifyMetabox.php:255, src/Admin/Framework/Classes/DarkifyOptions.php:635, src/Admin/Framework/functions/actions.php:39, src/Admin/Framework/fields/button_set/button_set.php:59, src/Admin/Framework/fields/checkbox/checkbox.php:83, src/Admin/Framework/fields/radio/radio.php:77, src/Admin/Framework/fields/select/select.php:115
+msgid "No data available."
+msgstr ""
+
+#: src/Admin/Framework/Classes/DarkifyMetabox.php:272, src/Admin/Framework/Classes/DarkifyOptions.php:537, src/Admin/Framework/Classes/DarkifyOptions.php:658, src/Admin/Framework/fields/backup/backup.php:38
+msgid "Reset"
+msgstr ""
+
+#: src/Admin/Framework/Classes/DarkifyMetabox.php:273
+msgid "update post"
+msgstr ""
+
+#: src/Admin/Framework/Classes/DarkifyMetabox.php:273
+msgid "Cancel"
+msgstr ""
+
+#: src/Admin/Framework/Classes/DarkifyOptions.php:170
+msgid "Error while saving the changes."
+msgstr ""
+
+#: src/Admin/Framework/Classes/DarkifyOptions.php:230
+msgid "Settings successfully imported."
+msgstr ""
+
+#: src/Admin/Framework/Classes/DarkifyOptions.php:267, src/Admin/Framework/Classes/DarkifyOptions.php:241
+msgid "Default settings restored."
+msgstr ""
+
+#: src/Admin/Framework/Classes/DarkifyOptions.php:530
+msgid "show all settings"
+msgstr ""
+
+#: src/Admin/Framework/Classes/DarkifyOptions.php:532, src/Admin/Framework/fields/icon/icon.php:57
+msgid "Search..."
+msgstr ""
+
+#: src/Admin/Framework/Classes/DarkifyOptions.php:535
+msgid "Save Settings"
+msgstr ""
+
+#: src/Admin/Framework/Classes/DarkifyOptions.php:535, src/Admin/Framework/Classes/DarkifyOptions.php:656
+msgid "Saving..."
+msgstr ""
+
+#: src/Admin/Framework/Classes/DarkifyOptions.php:536, src/Admin/Framework/Classes/DarkifyOptions.php:657
+msgid "Reset Tab"
+msgstr ""
+
+#: src/Admin/Framework/Classes/DarkifyOptions.php:536, src/Admin/Framework/Classes/DarkifyOptions.php:657
+msgid "Are you sure to reset this section options?"
+msgstr ""
+
+#: src/Admin/Framework/Classes/DarkifyOptions.php:537, src/Admin/Framework/Classes/DarkifyOptions.php:658
+msgid "Reset All"
+msgstr ""
+
+#: src/Admin/Framework/Classes/DarkifyOptions.php:537, src/Admin/Framework/Classes/DarkifyOptions.php:658
+msgid "Are you sure you want to reset all settings to default values?"
+msgstr ""
+
+#: src/Admin/Framework/Classes/DarkifyOptions.php:656
+msgid "Save"
+msgstr ""
+
+#: src/Admin/Framework/functions/actions.php:16, src/Admin/Framework/functions/actions.php:64, src/Admin/Framework/functions/actions.php:106, src/Admin/Framework/functions/actions.php:139, src/Admin/Framework/functions/actions.php:174
+msgid "Error: Invalid nonce verification."
+msgstr ""
+
+#: src/Admin/Framework/functions/actions.php:68, src/Admin/Framework/functions/actions.php:110
+msgid "Error: Invalid key."
+msgstr ""
+
+#: src/Admin/Framework/functions/actions.php:114
+msgid "Error: The response is not a valid JSON response."
+msgstr ""
+
+#: src/Admin/Framework/functions/actions.php:178
+msgid "Error: Invalid term ID."
+msgstr ""
+
+#: src/Admin/Framework/functions/actions.php:184
+msgid "Error: You do not have permission to do that."
+msgstr ""
+
+#: src/Admin/Framework/functions/validate.php:14, src/Admin/Framework/functions/validate.php:78
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: src/Admin/Framework/functions/validate.php:30, src/Admin/Framework/functions/validate.php:96
+msgid "Please enter a valid number."
+msgstr ""
+
+#: src/Admin/Framework/functions/validate.php:46, src/Admin/Framework/functions/validate.php:114
+msgid "This field is required."
+msgstr ""
+
+#: src/Admin/Framework/functions/validate.php:62, src/Admin/Framework/functions/validate.php:132
+msgid "Please enter a valid URL."
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:42, src/Admin/Framework/fields/media/media.php:62
+msgid "Not selected"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:125
+msgid "Direction"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:132
+msgid "Gradient Direction"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:133
+msgid "&#8659; top to bottom"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:134
+msgid "&#8658; left to right"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:135
+msgid "&#8664; corner top to right"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:136
+msgid "&#8665; corner top to left"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:189
+msgid "Background Position"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:190
+msgid "Left Top"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:191
+msgid "Left Center"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:192
+msgid "Left Bottom"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:193
+msgid "Center Top"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:194
+msgid "Center Center"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:195
+msgid "Center Bottom"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:196
+msgid "Right Top"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:197
+msgid "Right Center"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:198
+msgid "Right Bottom"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:217
+msgid "Background Repeat"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:218
+msgid "Repeat"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:219
+msgid "No Repeat"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:220
+msgid "Repeat Horizontally"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:221
+msgid "Repeat Vertically"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:240
+msgid "Background Attachment"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:241
+msgid "Scroll"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:242
+msgid "Fixed"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:261
+msgid "Background Size"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:262
+msgid "Cover"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:263
+msgid "Contain"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:264
+msgid "Auto"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:283
+msgid "Background Origin"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:284, src/Admin/Framework/fields/background/background.php:307
+msgid "Padding Box"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:285, src/Admin/Framework/fields/background/background.php:306
+msgid "Border Box"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:286, src/Admin/Framework/fields/background/background.php:308
+msgid "Content Box"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:305
+msgid "Background Clip"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:327
+msgid "Background Blend Mode"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:328, src/Admin/Framework/fields/link_color/link_color.php:39
+msgid "Normal"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:329
+msgid "Multiply"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:330
+msgid "Screen"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:331
+msgid "Overlay"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:332
+msgid "Darken"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:333
+msgid "Lighten"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:334
+msgid "Color Dodge"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:335
+msgid "Saturation"
+msgstr ""
+
+#: src/Admin/Framework/fields/background/background.php:337
+msgid "Luminosity"
+msgstr ""
+
+#: src/Admin/Framework/fields/backup/backup.php:33
+msgid "Import"
+msgstr ""
+
+#: src/Admin/Framework/fields/backup/backup.php:36
+msgid "Export & Download"
+msgstr ""
+
+#: src/Admin/Framework/fields/border/border.php:53, src/Admin/Framework/fields/spacing/spacing.php:27
+msgid "top"
+msgstr ""
+
+#: src/Admin/Framework/fields/border/border.php:54, src/Admin/Framework/fields/spacing/spacing.php:28
+msgid "right"
+msgstr ""
+
+#: src/Admin/Framework/fields/border/border.php:55, src/Admin/Framework/fields/spacing/spacing.php:29
+msgid "bottom"
+msgstr ""
+
+#: src/Admin/Framework/fields/border/border.php:56, src/Admin/Framework/fields/spacing/spacing.php:30
+msgid "left"
+msgstr ""
+
+#: src/Admin/Framework/fields/border/border.php:57, src/Admin/Framework/fields/spacing/spacing.php:31
+msgid "all"
+msgstr ""
+
+#: src/Admin/Framework/fields/border/border.php:84
+msgid "Solid"
+msgstr ""
+
+#: src/Admin/Framework/fields/border/border.php:85
+msgid "Dashed"
+msgstr ""
+
+#: src/Admin/Framework/fields/border/border.php:86
+msgid "Dotted"
+msgstr ""
+
+#: src/Admin/Framework/fields/border/border.php:87
+msgid "Double"
+msgstr ""
+
+#: src/Admin/Framework/fields/border/border.php:88
+msgid "Inset"
+msgstr ""
+
+#: src/Admin/Framework/fields/border/border.php:89
+msgid "Outset"
+msgstr ""
+
+#: src/Admin/Framework/fields/border/border.php:90
+msgid "Groove"
+msgstr ""
+
+#: src/Admin/Framework/fields/border/border.php:91
+msgid "ridge"
+msgstr ""
+
+#: src/Admin/Framework/fields/border/border.php:92
+msgid "None"
+msgstr ""
+
+#: src/Admin/Framework/fields/border/border.php:136
+msgid "Style"
+msgstr ""
+
+#: src/Admin/Framework/fields/border/border.php:150
+msgid "Light Color"
+msgstr ""
+
+#: src/Admin/Framework/fields/border/border.php:157, src/Admin/Framework/fields/link_color/link_color.php:41
+msgid "Active"
+msgstr ""
+
+#: src/Admin/Framework/fields/border/border.php:164
+msgid "Dark Color"
+msgstr ""
+
+#: src/Admin/Framework/fields/border/border.php:172
+msgid "Radius"
+msgstr ""
+
+#: src/Admin/Framework/fields/checkbox/checkbox.php:25
+msgid "Check/Uncheck All"
+msgstr ""
+
+#: src/Admin/Framework/fields/datetime/datetime.php:58
+msgid ""
+msgstr ""
+
+#: src/Admin/Framework/fields/dimensions/dimensions.php:27
+msgid "width"
+msgstr ""
+
+#: src/Admin/Framework/fields/dimensions/dimensions.php:28
+msgid "height"
+msgstr ""
+
+#: src/Admin/Framework/fields/gallery/gallery.php:22
+msgid "Add Gallery"
+msgstr ""
+
+#: src/Admin/Framework/fields/gallery/gallery.php:23
+msgid "Edit Gallery"
+msgstr ""
+
+#: src/Admin/Framework/fields/gallery/gallery.php:24
+msgid "Clear"
+msgstr ""
+
+#: src/Admin/Framework/fields/group/group.php:29
+msgid "Add New"
+msgstr ""
+
+#: src/Admin/Framework/fields/group/group.php:33, src/Admin/Framework/fields/repeater/repeater.php:95
+msgid "You cannot add more."
+msgstr ""
+
+#: src/Admin/Framework/fields/group/group.php:34, src/Admin/Framework/fields/repeater/repeater.php:96
+msgid "You cannot remove more."
+msgstr ""
+
+#: src/Admin/Framework/fields/group/group.php:61, src/Admin/Framework/fields/group/group.php:116, src/Admin/Framework/fields/repeater/repeater.php:55, src/Admin/Framework/fields/repeater/repeater.php:83
+msgid "Are you sure to delete this item?"
+msgstr ""
+
+#: src/Admin/Framework/fields/group/group.php:50, src/Admin/Framework/fields/repeater/repeater.php:34
+msgid "Error: Field ID conflict."
+msgstr ""
+
+#: src/Admin/Framework/fields/icon/icon.php:20, src/Admin/Framework/fields/icon/icon.php:53
+msgid "Add Icon"
+msgstr ""
+
+#: src/Admin/Framework/fields/icon/icon.php:21
+msgid "Remove Icon"
+msgstr ""
+
+#: src/Admin/Framework/fields/image_select/image_select.php:55, src/Admin/Framework/fields/palette/palette.php:48
+msgid "Demo"
+msgstr ""
+
+#: src/Admin/Framework/fields/license/license.php:51
+msgid "You're using Darkify Lite — no license required. Enjoy! 😊"
+msgstr ""
+
+#: src/Admin/Framework/fields/link/link.php:22
+msgid "Add Link"
+msgstr ""
+
+#: src/Admin/Framework/fields/link/link.php:23
+msgid "Edit Link"
+msgstr ""
+
+#: src/Admin/Framework/fields/link/link.php:24
+msgid "Remove Link"
+msgstr ""
+
+#: src/Admin/Framework/fields/link_color/link_color.php:40
+msgid "Hover"
+msgstr ""
+
+#: src/Admin/Framework/fields/link_color/link_color.php:42
+msgid "Visited"
+msgstr ""
+
+#: src/Admin/Framework/fields/link_color/link_color.php:43
+msgid "Focus"
+msgstr ""
+
+#: src/Admin/Framework/fields/media/media.php:27, src/Admin/Framework/fields/upload/upload.php:26
+msgid "Upload"
+msgstr ""
+
+#: src/Admin/Framework/fields/media/media.php:28, src/Admin/Framework/fields/upload/upload.php:27
+msgid "Remove"
+msgstr ""
+
+#: src/Admin/Framework/fields/switcher/switcher.php:20
+msgid "On"
+msgstr ""
+
+#: src/Admin/Framework/fields/switcher/switcher.php:21
+msgid "Off"
+msgstr ""
